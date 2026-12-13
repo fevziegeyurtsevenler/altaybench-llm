@@ -1,0 +1,17 @@
+# data stays on Hugging Face (gated); results stay local
+data
+data/
+hf/data/
+hf/*.py
+hf/examples/
+hf/LICENSE*
+hf/README.md
+hf/CITATION.cff
+hf/CHANGELOG.md
+hf/README.en.md
+hf/requirements.txt
+preds/
+results/
+__pycache__/
+*.pyc
+.DS_Store
