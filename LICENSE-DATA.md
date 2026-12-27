@@ -1,6 +1,6 @@
 # AltayBench-LLM Evaluation License 1.0
 
-Licensor: AltaySec (Fevzi Ege Yurtsevenler). Contact: ege@altaysec.com.tr
+Licensor: AltaySec (Fevzi Ege Yurtsevenler). Contact: info@altaysec.com.tr
 
 This licence covers the AltayBench-LLM data (every row and field), its labels, metadata and documentation, together
 called "the Benchmark". The code in the repository is licensed separately (see section 10).

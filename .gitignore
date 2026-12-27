@@ -1,17 +1,16 @@
-# data stays on Hugging Face (gated); results stay local
+# data stays on Hugging Face (gated); results and logs stay local, they contain benchmark rows
 data
 data/
-hf/data/
-hf/*.py
-hf/examples/
-hf/LICENSE*
-hf/README.md
-hf/CITATION.cff
-hf/CHANGELOG.md
-hf/README.en.md
-hf/requirements.txt
+hf/
 preds/
 results/
+logs/
+out/
+sonuc/
+*.eval
+samples_*.jsonl
+*.parquet
+.venv/
 __pycache__/
 *.pyc
 .DS_Store
